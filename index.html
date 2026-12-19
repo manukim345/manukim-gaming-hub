@@ -58,7 +58,11 @@ function drawMatch(){let w=HV.clientWidth,h=HV.clientHeight;backdrop(w,h,perform
 function hud(w,text){HC.save();HC.fillStyle='#080a18b8';HC.beginPath();HC.roundRect(10,10,Math.min(w-20,245),29,9);HC.fill();HC.fillStyle='#edebff';HC.font='12px DM Mono';HC.textAlign='left';HC.textBaseline='middle';HC.fillText(text,20,25);HC.restore()}
 function drawOver(w,h){backdrop(w,h,performance.now()-HTime,'over');HC.fillStyle='#090a1bcc';HC.fillRect(0,0,w,h);HC.textAlign='center';HC.shadowColor=HPal.cyan;HC.shadowBlur=22;HC.fillStyle='#f4f3ff';HC.font='700 27px Space Grotesk';HC.fillText(HM==='mossymatch'&&HS>=8?'FOREST RESTORED!':'RUN OVER',w/2,h*.37);HC.shadowBlur=0;HC.fillStyle=HPal.lime;HC.font='600 17px Space Grotesk';HC.fillText(`SCORE  ${HS}`,w/2,h*.49);HC.fillStyle='#c3bdd7';HC.font='13px Space Grotesk';HC.fillText('CLICK TO PLAY AGAIN',w/2,h*.62);updateScore(`FINAL SCORE ${HS}`)}
 window.addEventListener('keydown',e=>{if(!document.querySelector('#playModal').classList.contains('open'))return;keys[e.key]=true;if(e.code==='Space'){e.preventDefault();if(HM==='beatburst')rhythmTap();if(HM==='skybound'||HM==='sushisprint')jumpNow()}if(e.key.toLowerCase()==='r'&&HOver)startGame(HM)});window.addEventListener('keyup',e=>keys[e.key]=false);
-</script></body></html>
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"f3a82ccdd25d49b394c3dfda180d7c78"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body></html>
 
 
 
