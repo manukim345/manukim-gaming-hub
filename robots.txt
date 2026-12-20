@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manukim345.github.io/sitemap.xml
